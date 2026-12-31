@@ -1,3 +1,23 @@
+ENCYDOS has two parts under two different licenses.
+
+1. THE ARTICLES (everything in the ENCYDOS folder except the scripts)
+
+   The article text is by the contributors of the Simple English Wikipedia,
+   June 2008, adapted for DOS browsers by ENCYDOS. It is available under the
+   Creative Commons Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0)
+   and also under the GNU Free Documentation License (GFDL).
+
+   Full texts: ccbysa3.htm and gfdl.htm in the ENCYDOS folder.
+   https://creativecommons.org/licenses/by-sa/3.0/
+   https://www.gnu.org/licenses/fdl-1.3.html
+
+   Each article's footer names its source page on simple.wikipedia.org,
+   whose history lists every author. The 0BSD license below does NOT apply
+   to the articles.
+
+2. THE SCRIPTS (build_all.py, enc_check.py, enc_links.py, enc_colors.py,
+   enc_looks.py)
+
 Copyright (c) 2026 ByteFolium
 
 Permission to use, copy, modify, and/or distribute this software for any
