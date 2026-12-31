@@ -1,0 +1,31 @@
+# KNOWN.TXT - problems looked at and accepted (enc_check.py --accept)
+# TAG  page  title. Delete a line to make that problem count again.
+MARKUP    art/a/b/b/abba8ecf.htm  Abbasid Empire
+MARKUP    art/a/n/n/anne0da7.htm  Anne of Cleves
+MARKUP    art/a/s/t/astrc181.htm  Astronomical unit
+MARKUP    art/b/o/r/bora2e2f.htm  Borat Sagdiyev
+EMPTYROW  art/c/a/n/cand1d63.htm  Candelaria (municipality)
+MARKUP    art/c/a/t/cate3c29.htm  Category:Upcoming films
+MARKUP    art/c/a/t/cate8bd4.htm  Category:German federal supreme courts
+MARKUP    art/c/a/t/catea572.htm  Category:German courts
+MARKUP    art/c/a/t/cateaa0a.htm  Category:Lists of three-character combinations
+MARKUP    art/c/a/t/catef160.htm  Category:Dictionary definitions
+MARKUP    art/c/a/t/catef821.htm  Category:Lists of two-character combinations
+MARKUP    art/c/o/m/combba06.htm  Combinatorial game theory
+MARKUP    art/f/r/a/fran0838.htm  Francesco Botticini
+MARKUP    art/g/e/o/georad7d.htm  George Town, Cayman Islands
+MARKUP    art/g/o/l/gold44e3.htm  Golden Earring
+MARKUP    art/i/s/r/isra0099.htm  Israel Defense Forces
+MARKUP    art/j/o/h/john075e.htm  John C. Calhoun
+EMPTYROW  art/k/k/w/kkwa815f.htm  Kkwaenggwari
+TALL      art/l/i/s/liste702.htm  List of municipalities in Switzerland
+MARKUP    art/p/o/l/poli8451.htm  Politics of Germany
+MARKUP    art/r/a/m/rama7bf0.htm  Ramananda Prasad
+MARKUP    art/r/e/s/rese75c2.htm  Reservoir Dogs
+MARKUP    art/r/i/c/rickde69.htm  Rickets
+MARKUP    art/s/a/k/sakee2c9.htm  Sake
+MARKUP    art/s/q/u/squa83fc.htm  Square foot gardening
+MARKUP    art/t/a/k/taki066d.htm  Taking Back Sunday
+MARKUP    art/t/h/e/thegf6b9.htm  The Gambia
+MARKUP    art/t/h/y/115t9818.htm  115 Thyra
+MARKUP    art/t/w/i/twincd4c.htm  Twin Dragons (film)
